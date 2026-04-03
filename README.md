@@ -31,9 +31,9 @@ The project aimed to deliver:
 The original **AT89S51** (4 kB Flash) processor proved too small to fit the
 new firmware with UART handling, EEPROM management, rotator state machine and
 display multiplexing. It was replaced with the **AT89S8253**
-(8 kB Flash + 2 kB on-chip EEPROM), which provides:
+(12 kB Flash + 2 kB on-chip EEPROM), which provides:
 
-- 8 kB program Flash — twice as much as the AT89S51,
+- 12 kB program Flash — 3x more as AT89S51,
 - hardware Watchdog timer (automatic reset on firmware hang),
 - additional Timer2 (used for precise display multiplexing),
 - the same hardware footprint (pin-compatible with the AT89Sx family).
